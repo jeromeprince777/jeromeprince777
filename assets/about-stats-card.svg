@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="jeromeprince777 About and Stats">
+  <defs>
+    <clipPath id="tickerClip">
+      <rect x="34" y="108" width="660" height="34"/>
+    </clipPath>
+    <clipPath id="avatarClip">
+      <rect x="738" y="34" width="128" height="128" rx="8"/>
+    </clipPath>
+    <linearGradient id="glintGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .pixel-art { shape-rendering: crispEdges; }
+
+    /* Transition 2A: Cross-fade & slide focus ticker */
+    @keyframes ticker1 {
+      0%, 26% { opacity: 1; transform: translateY(0px); }
+      33%, 93% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes ticker2 {
+      0%, 28% { opacity: 0; transform: translateY(14px); }
+      35%, 59% { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-14px); }
+    }
+    @keyframes ticker3 {
+      0%, 61% { opacity: 0; transform: translateY(14px); }
+      68%, 92% { opacity: 1; transform: translateY(0px); }
+      99%, 100% { opacity: 0; transform: translateY(-14px); }
+    }
+    .tick-1 { animation: ticker1 12s ease-in-out infinite; }
+    .tick-2 { animation: ticker2 12s ease-in-out infinite; }
+    .tick-3 { animation: ticker3 12s ease-in-out infinite; }
+
+    /* Transition 2B: Avatar glint & pixel sparkles */
+    @keyframes glintSweep {
+      0%, 60% { transform: translateX(-160px); }
+      100% { transform: translateX(180px); }
+    }
+    .avatar-glint { animation: glintSweep 5s ease-in-out infinite; }
+
+    @keyframes floatSpark {
+      0%, 100% { transform: translateY(0px); opacity: 0.35; }
+      50% { transform: translateY(-5px); opacity: 1; }
+    }
+    .spark-1 { animation: floatSpark 2.5s ease-in-out infinite; }
+    .spark-2 { animation: floatSpark 3.1s ease-in-out infinite 0.9s; }
+
+    /* Transition 2C: Sequential stat tile glow sweep */
+    @keyframes statGlow1 {
+      0%, 20% { stroke: #38bdf8; }
+      28%, 100% { stroke: #21262d; }
+    }
+    @keyframes statGlow2 {
+      0%, 22% { stroke: #21262d; }
+      28%, 45% { stroke: #3fb950; }
+      53%, 100% { stroke: #21262d; }
+    }
+    @keyframes statGlow3 {
+      0%, 47% { stroke: #21262d; }
+      53%, 70% { stroke: #a78bfa; }
+      78%, 100% { stroke: #21262d; }
+    }
+    @keyframes statGlow4 {
+      0%, 72% { stroke: #21262d; }
+      78%, 95% { stroke: #fbbf24; }
+      100% { stroke: #21262d; }
+    }
+    .stat-1 { animation: statGlow1 8s ease-in-out infinite; }
+    .stat-2 { animation: statGlow2 8s ease-in-out infinite; }
+    .stat-3 { animation: statGlow3 8s ease-in-out infinite; }
+    .stat-4 { animation: statGlow4 8s ease-in-out infinite; }
+
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .bar-glow { animation: barPulse 2.8s ease-in-out infinite; }
+  ]]></style>
+
+  <!-- About Card -->
+  <rect x="1" y="1" width="898" height="190" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="28" y="34" fill="#38bdf8" font-size="13" font-weight="700" letter-spacing="1.5" class="mono">&gt; ABOUT</text>
+  <rect x="108" y="21" width="138" height="18" rx="9" fill="#13231b" stroke="#238636" stroke-width="1"/>
+  <circle cx="120" cy="30" r="3" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="130" y="34" fill="#3fb950" font-size="10" font-weight="600" class="mono">TAMIL NADU · ONLINE</text>
+
+  <!-- Name & Bio -->
+  <text x="28" y="68" fill="#f0f6fc" font-size="26" font-weight="800" class="sans">jeromeprince777</text>
+  <text x="28" y="94" fill="#c9d1d9" font-size="14" class="sans">I love to use new applications and try to improve the UI design, features.</text>
+
+  <!-- Transitioning Focus Ticker -->
+  <rect x="28" y="108" width="684" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <g clip-path="url(#tickerClip)" class="mono" font-size="12">
+    <text x="40" y="128" fill="#79c0ff" class="tick-1">▸ Working on <tspan fill="#3fb950" font-weight="700">DevPort-Doctor</tspan> — local-first CLI &amp; MCP toolkit</text>
+    <text x="40" y="128" fill="#79c0ff" class="tick-2">▸ Building <tspan fill="#a78bfa" font-weight="700">AI Video &amp; Threat Intel</tspan> systems (omniwatch · Hacknex)</text>
+    <text x="40" y="128" fill="#79c0ff" class="tick-3">▸ Stack: <tspan fill="#fbbf24" font-weight="700">Python · JavaScript · HTML/CSS · MCP · RAG</tspan></text>
+  </g>
+
+  <!-- Metadata Strip -->
+  <text x="28" y="168" fill="#8b949e" font-size="12" class="mono">
+    Tamil Nadu, IN  ·  <tspan fill="#e6edf3">13</tspan> repositories  ·  <tspan fill="#e6edf3">Python / JS</tspan>  ·  open-source builder
+  </text>
+
+  <!-- Pixel Avatar Frame (Right) -->
+  <rect x="734" y="30" width="136" height="136" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <g clip-path="url(#avatarClip)" class="pixel-art">
+    <!-- Sunset / Neon Sky Backdrop -->
+    <rect x="738" y="34" width="128" height="128" fill="#111827"/>
+    <rect x="738" y="114" width="128" height="48" fill="#1e293b"/>
+    <!-- Pixel Coder Silhouette -->
+    <!-- Hoodie -->
+    <rect x="766" y="116" width="72" height="46" fill="#1d4ed8"/>
+    <rect x="774" y="124" width="56" height="38" fill="#2563eb"/>
+    <!-- Neck -->
+    <rect x="794" y="106" width="16" height="12" fill="#d99b66"/>
+    <!-- Head & Hair -->
+    <rect x="780" y="62" width="44" height="46" fill="#eab382"/>
+    <rect x="776" y="54" width="52" height="18" fill="#1e1b4b"/>
+    <rect x="774" y="64" width="8" height="18" fill="#1e1b4b"/>
+    <rect x="822" y="64" width="8" height="18" fill="#1e1b4b"/>
+    <!-- Glowing Glasses -->
+    <rect x="782" y="78" width="18" height="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="804" y="78" width="18" height="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="800" y="82" width="4" height="3" fill="#38bdf8"/>
+    <rect x="786" y="82" width="6" height="3" fill="#7dd3fc"/>
+    <rect x="808" y="82" width="6" height="3" fill="#7dd3fc"/>
+    <!-- Smile -->
+    <rect x="795" y="96" width="14" height="3" fill="#92400e"/>
+    <!-- Sparkles -->
+    <rect class="spark-1" x="748" y="48" width="6" height="6" fill="#38bdf8"/>
+    <rect class="spark-2" x="846" y="56" width="6" height="6" fill="#3fb950"/>
+    <!-- Glint sweep -->
+    <polygon class="avatar-glint" points="738,34 780,34 740,162 698,162" fill="url(#glintGrad)"/>
+  </g>
+
+  <!-- 4 Stat Cards Row -->
+  <!-- Card 1 -->
+  <g>
+    <rect x="1" y="208" width="212" height="100" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="2" class="stat-1"/>
+    <text x="22" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">41+</text>
+    <text x="22" y="278" fill="#8b949e" font-size="11" letter-spacing="1.5" class="mono">COMMITS</text>
+    <rect x="22" y="292" width="168" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="22" y="292" width="132" height="3" rx="1.5" fill="#38bdf8" class="bar-glow"/>
+  </g>
+  <!-- Card 2 -->
+  <g>
+    <rect x="230" y="208" width="212" height="100" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="2" class="stat-2"/>
+    <text x="251" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">9+</text>
+    <text x="251" y="278" fill="#8b949e" font-size="11" letter-spacing="1.5" class="mono">PULL REQS</text>
+    <rect x="251" y="292" width="168" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="251" y="292" width="108" height="3" rx="1.5" fill="#3fb950" class="bar-glow"/>
+  </g>
+  <!-- Card 3 -->
+  <g>
+    <rect x="459" y="208" width="212" height="100" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="2" class="stat-3"/>
+    <text x="480" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">13</text>
+    <text x="480" y="278" fill="#8b949e" font-size="11" letter-spacing="1.5" class="mono">REPOSITORIES</text>
+    <rect x="480" y="292" width="168" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="480" y="292" width="144" height="3" rx="1.5" fill="#a78bfa" class="bar-glow"/>
+  </g>
+  <!-- Card 4 -->
+  <g>
+    <rect x="688" y="208" width="211" height="100" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="2" class="stat-4"/>
+    <text x="709" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">2D+</text>
+    <text x="709" y="278" fill="#8b949e" font-size="11" letter-spacing="1.5" class="mono">BEST STREAK</text>
+    <rect x="709" y="292" width="168" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="709" y="292" width="96" height="3" rx="1.5" fill="#fbbf24" class="bar-glow"/>
+  </g>
+</svg>
