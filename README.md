@@ -22,9 +22,11 @@
 | Project | Focus | Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **DevPort-Doctor** | Local-first CLI & MCP toolkit for port conflicts, Docker & WSL networking | `Python` · `MCP` | [View Repo →](https://github.com/jeromeprince777/DevPort-Doctor) |
-| **omniwatch_HNX26EPS05** | Multi-stream video intelligence with conversational query | `Python` · `AI` | [View Repo →](https://github.com/jeromeprince777/omniwatch_HNX26EPS05-Multi-Stream-Video-Intelligence-with-Conversational-Query-) |
-| **Hacknex_PSI03** | AI-powered cyber threat intelligence platform (Mark-IV-302) | `Python` · `Security` | [View Repo →](https://github.com/jeromeprince777/Hacknex_PSI03-AI-Powered-Cyber-Threat-Intelligence_Mark-IV-302-) |
-| **KRONOS-RAG** | Retrieval-augmented generation pipeline & UI | `JavaScript` · `RAG` | [View Repo →](https://github.com/jeromeprince777/KRONOS-RAG) |
+| **omniwatch** | Multi-stream video intelligence with conversational query | `Python` · `YOLOv8` | [View Repo →](https://github.com/jeromeprince777/omniwatch) |
+| **threatweave** | Evidence-first AI cyber threat intelligence & attack chain platform | `Python` · `Security` | [View Repo →](https://github.com/jeromeprince777/threatweave) |
+| **kronos-rag** | Air-gapped hybrid RAG document intelligence platform | `FastAPI` · `React` | [View Repo →](https://github.com/jeromeprince777/kronos-rag) |
+| **aarogyasahayak-ai** | Smart healthcare disease predictor, symptom chatbot & outbreak map | `Python` · `XGBoost` | [View Repo →](https://github.com/jeromeprince777/aarogyasahayak-ai) |
+| **telemed-gaze-communicator** | Eye-blink & gaze patient communicator with Telegram caregiver alerts | `Python` · `OpenCV` | [View Repo →](https://github.com/jeromeprince777/telemed-gaze-communicator) |
 
 <div align="center">
 

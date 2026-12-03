@@ -106,7 +106,7 @@
       <rect x="504" y="103" width="8" height="8" fill="#22c55e"/>
       <rect x="528" y="103" width="8" height="8" fill="#22c55e"/>
     </g>
-    <text x="582" y="78" fill="#f0f6fc" font-size="16" font-weight="700" class="mono">omniwatch_HNX26EPS05</text>
+    <text x="582" y="78" fill="#f0f6fc" font-size="16" font-weight="700" class="mono">omniwatch</text>
     <text x="582" y="99" fill="#8b949e" font-size="12" class="sans">Multi-stream video intelligence with</text>
     <text x="582" y="116" fill="#8b949e" font-size="12" class="sans">conversational query capabilities.</text>
     <circle cx="588" cy="140" r="5" fill="#3572A5"/>
@@ -128,9 +128,9 @@
       <rect x="48" y="241" width="8" height="8" fill="#8b5cf6"/>
       <rect x="68" y="241" width="8" height="8" fill="#8b5cf6"/>
     </g>
-    <text x="124" y="216" fill="#f0f6fc" font-size="16" font-weight="700" class="mono">Hacknex_PSI03</text>
-    <text x="124" y="237" fill="#8b949e" font-size="12" class="sans">AI-powered cyber threat intelligence</text>
-    <text x="124" y="254" fill="#8b949e" font-size="12" class="sans">platform (Mark-IV-302).</text>
+    <text x="124" y="216" fill="#f0f6fc" font-size="16" font-weight="700" class="mono">threatweave</text>
+    <text x="124" y="237" fill="#8b949e" font-size="12" class="sans">Evidence-first AI cyber threat</text>
+    <text x="124" y="254" fill="#8b949e" font-size="12" class="sans">intelligence &amp; attack chain engine.</text>
     <circle cx="130" cy="278" r="5" fill="#3572A5"/>
     <text x="142" y="282" fill="#c9d1d9" font-size="11" class="mono">Python</text>
     <text x="364" y="282" fill="#a78bfa" font-size="11" class="mono">Security</text>
@@ -151,7 +151,7 @@
       <rect x="506" y="241" width="8" height="8" fill="#f59e0b"/>
       <rect x="526" y="241" width="8" height="8" fill="#f59e0b"/>
     </g>
-    <text x="582" y="216" fill="#f0f6fc" font-size="16" font-weight="700" class="mono">KRONOS-RAG</text>
+    <text x="582" y="216" fill="#f0f6fc" font-size="16" font-weight="700" class="mono">kronos-rag</text>
     <text x="582" y="237" fill="#8b949e" font-size="12" class="sans">Retrieval-augmented generation</text>
     <text x="582" y="254" fill="#8b949e" font-size="12" class="sans">pipeline and interactive UI.</text>
     <circle cx="588" cy="278" r="5" fill="#f1e05a"/>
@@ -243,5 +243,5 @@
   <text x="772" y="386" fill="#38bdf8" font-size="24" font-weight="800" class="mono">60+</text>
 
   <text x="772" y="410" fill="#8b949e" font-size="10" letter-spacing="1.2" class="mono">PUBLIC REPOS</text>
-  <text x="772" y="432" fill="#a78bfa" font-size="20" font-weight="800" class="mono">13</text>
+  <text x="772" y="432" fill="#a78bfa" font-size="20" font-weight="800" class="mono">7</text>
 </svg>
