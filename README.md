@@ -21,6 +21,7 @@
 
 | Project | Focus | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **llmroute** | Evidence-based LLM routing engine powered by LiteLLM ([`llmroute-ai`](https://pypi.org/project/llmroute-ai/) on PyPI) | `Python` · `LiteLLM` · `FastAPI` | [View Repo →](https://github.com/jeromeprince777/llmroute) |
 | **DevPort-Doctor** | Local-first CLI & MCP toolkit for port conflicts, Docker & WSL networking | `Python` · `MCP` | [View Repo →](https://github.com/jeromeprince777/DevPort-Doctor) |
 | **omniwatch** | Multi-stream video intelligence with conversational query | `Python` · `YOLOv8` | [View Repo →](https://github.com/jeromeprince777/omniwatch) |
 | **threatweave** | Evidence-first AI cyber threat intelligence & attack chain platform | `Python` · `Security` | [View Repo →](https://github.com/jeromeprince777/threatweave) |
@@ -35,6 +36,8 @@
 **Tech Stack**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)

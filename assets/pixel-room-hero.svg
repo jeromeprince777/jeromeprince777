@@ -268,14 +268,14 @@
   <g clip-path="url(#screenClip)">
     <g class="terminal-lines mono" font-size="10.5">
       <text x="314" y="152" fill="#3fb950">$ git log --oneline -n 6</text>
-      <text x="314" y="166" fill="#79c0ff">a91f2c4 <tspan fill="#e6edf3">DevPort-Doctor: feat: port scan</tspan></text>
-      <text x="314" y="180" fill="#79c0ff">8d3e110 <tspan fill="#e6edf3">DevPort-Doctor: Merge PR #10</tspan></text>
+      <text x="314" y="166" fill="#79c0ff">9fb2ce0 <tspan fill="#e6edf3">llmroute: release v0.1.0 PyPI</tspan></text>
+      <text x="314" y="180" fill="#79c0ff">a91f2c4 <tspan fill="#e6edf3">DevPort-Doctor: feat: port scan</tspan></text>
       <text x="314" y="194" fill="#79c0ff">7c0b9a2 <tspan fill="#e6edf3">omniwatch: multi-stream query</tspan></text>
       <text x="314" y="208" fill="#79c0ff">5e4d218 <tspan fill="#e6edf3">threatweave: AI cyber threat intel</tspan></text>
       <text x="314" y="222" fill="#79c0ff">3a9c004 <tspan fill="#e6edf3">kronos-rag: hybrid vector search</tspan></text>
       <text x="314" y="236" fill="#79c0ff">1f8e772 <tspan fill="#e6edf3">aarogyasahayak-ai: outbreak map</tspan></text>
-      <text x="314" y="250" fill="#3fb950">$ devport check --all <tspan fill="#a5d6ff">[PASS]</tspan></text>
-      <text x="314" y="264" fill="#e6edf3">listening: 7 repos · Tamil Nadu</text>
+      <text x="314" y="250" fill="#3fb950">$ llmroute demo <tspan fill="#a5d6ff">[PASS]</tspan></text>
+      <text x="314" y="264" fill="#e6edf3">listening: 8 repos · Tamil Nadu</text>
       <text x="314" y="278" fill="#3fb950">$ _</text>
     </g>
     <rect x="314" y="216" width="6" height="10" fill="#3fb950" class="cursor-blink"/>
