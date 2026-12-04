@@ -97,7 +97,7 @@
 
   <!-- Name & Bio -->
   <text x="28" y="68" fill="#f0f6fc" font-size="26" font-weight="800" class="sans">jeromeprince777</text>
-  <text x="28" y="94" fill="#c9d1d9" font-size="14" class="sans">I love to use new applications and try to improve the UI design, features.</text>
+  <text x="28" y="94" fill="#c9d1d9" font-size="13.5" class="sans">Building AI infrastructure &amp; local-first dev tools (llmroute-ai, DevPort-Doctor, OmniWatch).</text>
 
   <!-- Transitioning Focus Ticker -->
   <rect x="28" y="108" width="684" height="32" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
@@ -109,7 +109,7 @@
 
   <!-- Metadata Strip -->
   <text x="28" y="168" fill="#8b949e" font-size="12" class="mono">
-    Tamil Nadu, IN  ·  <tspan fill="#e6edf3">8</tspan> repositories  ·  <tspan fill="#e6edf3">Python / JS</tspan>  ·  open-source builder
+    Tamil Nadu, IN  ·  <tspan fill="#e6edf3">8</tspan> repositories  ·  <tspan fill="#e6edf3">Python / FastAPI / React</tspan>  ·  open-source builder
   </text>
 
   <!-- Pixel Avatar Frame (Right) -->
