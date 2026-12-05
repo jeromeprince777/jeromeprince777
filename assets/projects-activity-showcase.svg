@@ -185,7 +185,7 @@
   <text id="act-best-streak" x="632" y="428" fill="#f0f6fc" font-size="18" font-weight="800" class="mono">4 days</text>
 
   <text x="772" y="362" fill="#8b949e" font-size="10" letter-spacing="1.2" class="mono">THIS YEAR</text>
-  <text id="act-this-year" x="772" y="386" fill="#38bdf8" font-size="24" font-weight="800" class="mono">253</text>
+  <text id="act-this-year" x="772" y="386" fill="#38bdf8" font-size="24" font-weight="800" class="mono">254</text>
 
   <text x="772" y="410" fill="#8b949e" font-size="10" letter-spacing="1.2" class="mono">PUBLIC REPOS</text>
   <text id="act-repos" x="772" y="432" fill="#a78bfa" font-size="20" font-weight="800" class="mono">10</text>
