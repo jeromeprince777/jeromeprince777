@@ -109,7 +109,7 @@
 
   <!-- Metadata Strip -->
   <text x="28" y="168" fill="#8b949e" font-size="12" class="mono">
-    Tamil Nadu, IN  ·  <tspan id="meta-repos" fill="#e6edf3">10</tspan> repositories  ·  <tspan fill="#e6edf3">Rust / Python / FastAPI / React</tspan>  ·  open-source builder
+    Tamil Nadu, IN  ·  <tspan id="meta-repos" fill="#e6edf3">11</tspan> repositories  ·  <tspan fill="#e6edf3">Rust / Python / FastAPI / React</tspan>  ·  open-source builder
   </text>
 
   <!-- Pixel Avatar Frame (Right) -->
@@ -148,7 +148,7 @@
   <!-- Card 1 -->
   <g>
     <rect x="1" y="208" width="212" height="100" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="2" class="stat-1"/>
-    <text id="stat-commits" x="22" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">157</text>
+    <text id="stat-commits" x="22" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">181</text>
     <text x="22" y="278" fill="#8b949e" font-size="11" letter-spacing="1.5" class="mono">COMMITS</text>
     <rect x="22" y="292" width="168" height="3" rx="1.5" fill="#161b22"/>
     <rect x="22" y="292" width="150" height="3" rx="1.5" fill="#38bdf8" class="bar-glow"/>
@@ -156,7 +156,7 @@
   <!-- Card 2 -->
   <g>
     <rect x="230" y="208" width="212" height="100" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="2" class="stat-2"/>
-    <text id="stat-prs" x="251" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">58</text>
+    <text id="stat-prs" x="251" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">73</text>
     <text x="251" y="278" fill="#8b949e" font-size="11" letter-spacing="1.5" class="mono">PULL REQS</text>
     <rect x="251" y="292" width="168" height="3" rx="1.5" fill="#161b22"/>
     <rect x="251" y="292" width="142" height="3" rx="1.5" fill="#3fb950" class="bar-glow"/>
@@ -164,7 +164,7 @@
   <!-- Card 3 -->
   <g>
     <rect x="459" y="208" width="212" height="100" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="2" class="stat-3"/>
-    <text id="stat-repos" x="480" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">10</text>
+    <text id="stat-repos" x="480" y="256" fill="#f0f6fc" font-size="30" font-weight="800" class="mono">11</text>
     <text x="480" y="278" fill="#8b949e" font-size="11" letter-spacing="1.5" class="mono">REPOSITORIES</text>
     <rect x="480" y="292" width="168" height="3" rx="1.5" fill="#161b22"/>
     <rect x="480" y="292" width="148" height="3" rx="1.5" fill="#a78bfa" class="bar-glow"/>
