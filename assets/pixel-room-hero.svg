@@ -269,14 +269,14 @@
     <!-- LIVE_TERMINAL_START -->
     <g class="terminal-lines mono" font-size="10.5">
       <text x="314" y="152" fill="#3fb950">$ git log --oneline -n 6</text>
-      <text x="314" y="166" fill="#79c0ff">0160abc <tspan fill="#e6edf3">jeromeprince777: docs(profile):...</tspan></text>
-      <text x="314" y="180" fill="#79c0ff">4ac78f9 <tspan fill="#e6edf3">Hopvorn: chore: group Dependabo...</tspan></text>
-      <text x="314" y="194" fill="#79c0ff">9ef0fb0 <tspan fill="#e6edf3">Hopvorn: feat(website): add res...</tspan></text>
-      <text x="314" y="208" fill="#79c0ff">5e081c0 <tspan fill="#e6edf3">Hopvorn: docs: add custom SVG a...</tspan></text>
-      <text x="314" y="222" fill="#79c0ff">beddc56 <tspan fill="#e6edf3">Hopvorn: docs: add license, com...</tspan></text>
-      <text x="314" y="236" fill="#79c0ff">4793e83 <tspan fill="#e6edf3">Hopvorn: feat(python): add Hopv...</tspan></text>
-      <text x="314" y="250" fill="#3fb950">$ hopvorn --version <tspan fill="#a5d6ff">[v1.0.0]</tspan></text>
-      <text x="314" y="264" fill="#e6edf3">listening: 9 repos · Tamil Nadu</text>
+      <text x="314" y="166" fill="#79c0ff">113a099 <tspan fill="#e6edf3">StintLock: Merge pull request #...</tspan></text>
+      <text x="314" y="180" fill="#79c0ff">4f51ed3 <tspan fill="#e6edf3">StintLock: docs: add PyPI badge...</tspan></text>
+      <text x="314" y="194" fill="#79c0ff">148c10f <tspan fill="#e6edf3">StintLock: Merge pull request #...</tspan></text>
+      <text x="314" y="208" fill="#79c0ff">5facd98 <tspan fill="#e6edf3">StintLock: chore: rename AgentC...</tspan></text>
+      <text x="314" y="222" fill="#79c0ff">aad10fd <tspan fill="#e6edf3">StintLock: Merge pull request #...</tspan></text>
+      <text x="314" y="236" fill="#79c0ff">9e8c227 <tspan fill="#e6edf3">StintLock: docs: add animated h...</tspan></text>
+      <text x="314" y="250" fill="#3fb950">$ stintlock --version <tspan fill="#a5d6ff">[v0.1.0]</tspan></text>
+      <text x="314" y="264" fill="#e6edf3">listening: 10 repos · Tamil Nadu</text>
       <text x="314" y="278" fill="#3fb950">$ _</text>
     </g>
     <!-- LIVE_TERMINAL_END -->

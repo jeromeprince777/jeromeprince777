@@ -9,6 +9,7 @@ import re
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 from pathlib import Path
 
 OWNER = os.environ.get("GITHUB_ACTOR", "jeromeprince777")
@@ -37,7 +38,12 @@ query($login: String!) {
 """
 
 
-def gh_request(url: str, method: str = "GET", body: dict | None = None, accept: str = "application/vnd.github+json") -> dict:
+def gh_request(
+    url: str,
+    method: str = "GET",
+    body: dict | None = None,
+    accept: str = "application/vnd.github+json",
+) -> dict | list:
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
         raise RuntimeError("Missing GITHUB_TOKEN or GH_TOKEN environment variable.")
@@ -152,6 +158,134 @@ def build_heatmap_cells(days: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def replace_markdown_block(text: str, start_marker: str, end_marker: str, inner: str) -> str:
+    pattern = rf"({re.escape(start_marker)})(.*?)({re.escape(end_marker)})"
+    replaced, count = re.subn(
+        pattern,
+        lambda m: f"{m.group(1)}\n{inner}\n{m.group(3)}",
+        text,
+        count=1,
+        flags=re.DOTALL,
+    )
+    if count == 0:
+        raise RuntimeError(f"Could not locate markers {start_marker}..{end_marker}")
+    return replaced
+
+
+def _md_escape(value: str) -> str:
+    return value.replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
+
+
+def _to_utc_key_and_label(raw_ts: str) -> tuple[str, str]:
+    if not raw_ts:
+        return "", ""
+    try:
+        dt = datetime.fromisoformat(raw_ts.replace("Z", "+00:00")).astimezone(timezone.utc)
+        return dt.strftime("%Y-%m-%dT%H:%M:%SZ"), dt.strftime("%Y-%m-%d %H:%M")
+    except ValueError:
+        return raw_ts, raw_ts[:16].replace("T", " ")
+
+
+def _truncate(text: str, limit: int) -> str:
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
+
+
+def build_live_activity_markdown(
+    events: list[dict],
+    commits: list[dict],
+    stats: dict[str, int],
+) -> str:
+    summary = (
+        f"**{stats['commits']}** commits · "
+        f"**{stats['prs']}** PRs · "
+        f"**{stats['repos']}** public repos · "
+        f"**{stats['contributions']}** contributions this year · "
+        f"**{stats['cur_streak']}d** active streak"
+    )
+    items: list[tuple[str, str, str, str, str]] = []
+
+    for ev in events:
+        ev_type = ev.get("type", "")
+        repo_full = (ev.get("repo") or {}).get("name") or f"{OWNER}/{OWNER}"
+        repo_short = repo_full.split("/")[-1]
+        repo_url = f"https://github.com/{repo_full}"
+        sort_ts, ts = _to_utc_key_and_label(ev.get("created_at") or "")
+        payload = ev.get("payload") or {}
+
+        if ev_type == "ReleaseEvent" and payload.get("action") == "published":
+            rel = payload.get("release") or {}
+            tag = rel.get("tag_name") or "release"
+            rel_url = rel.get("html_url") or f"{repo_url}/releases/tag/{tag}"
+            items.append(
+                (sort_ts, ts, "Release", f"Published [`{tag}`]({rel_url})", f"[`{repo_short}`]({repo_url})")
+            )
+        elif ev_type == "PullRequestEvent":
+            pr = payload.get("pull_request") or {}
+            num = pr.get("number")
+            if not num:
+                continue
+            raw_title = _md_escape(pr.get("title") or "")
+            pr_url = pr.get("html_url") or f"{repo_url}/pull/{num}"
+            merged = pr.get("merged", False)
+            action = (
+                "Merged"
+                if (payload.get("action") == "closed" and merged)
+                else (payload.get("action") or "updated").capitalize()
+            )
+            if action not in {"Merged", "Opened"}:
+                continue
+            detail = (
+                f"[#{num} {_truncate(raw_title, 54)}]({pr_url})"
+                if raw_title
+                else f"[Pull Request #{num}]({pr_url})"
+            )
+            items.append((sort_ts, ts, f"PR {action}", detail, f"[`{repo_short}`]({repo_url})"))
+        elif ev_type == "CreateEvent":
+            ref_type = payload.get("ref_type") or "ref"
+            ref = payload.get("ref") or ""
+            if ref_type == "tag":
+                items.append(
+                    (sort_ts, ts, "Tag", f"Tagged [`{ref}`]({repo_url}/releases/tag/{ref})", f"[`{repo_short}`]({repo_url})")
+                )
+            elif ref_type == "repository":
+                items.append((sort_ts, ts, "Repo", f"Created [`{repo_short}`]({repo_url})", f"[`{repo_short}`]({repo_url})"))
+
+    for item in commits[:10]:
+        sha = (item.get("sha") or "")[:7]
+        repo_full = (item.get("repository") or {}).get("full_name") or f"{OWNER}/{OWNER}"
+        repo_short = repo_full.split("/")[-1]
+        repo_url = f"https://github.com/{repo_full}"
+        msg = _md_escape(((item.get("commit") or {}).get("message") or "update").splitlines()[0])
+        if msg.startswith("Merge pull request #"):
+            continue
+        sort_ts, ts = _to_utc_key_and_label(((item.get("commit") or {}).get("author") or {}).get("date") or "")
+        html_url = item.get("html_url") or repo_url
+        if sort_ts and sha:
+            items.append(
+                (sort_ts, ts, "Commit", f"[`{sha}`]({html_url}) {_truncate(msg, 56)}", f"[`{repo_short}`]({repo_url})")
+            )
+
+    items.sort(key=lambda row: row[0], reverse=True)
+
+    rows: list[str] = [
+        summary,
+        "",
+        "| Date (UTC) | Event | Details | Repository |",
+        "| :--- | :--- | :--- | :--- |",
+    ]
+    seen_keys: set[tuple[str, str, str]] = set()
+    for _, ts, kind, detail, repo_link in items:
+        key = (kind, detail, repo_link)
+        if key in seen_keys:
+            continue
+        seen_keys.add(key)
+        rows.append(f"| `{ts}` | `{kind}` | {detail} | {repo_link} |")
+        if len(seen_keys) >= 8:
+            break
+
+    return "\n".join(rows)
+
+
 def build_terminal_lines(commits: list[dict], repo_count: int) -> str:
     rows = ['    <g class="terminal-lines mono" font-size="10.5">', '      <text x="314" y="152" fill="#3fb950">$ git log --oneline -n 6</text>']
     y_start = 166
@@ -166,7 +300,7 @@ def build_terminal_lines(commits: list[dict], repo_count: int) -> str:
         rows.append(
             f'      <text x="314" y="{y}" fill="#79c0ff">{html.escape(sha)} <tspan fill="#e6edf3">{html.escape(label)}</tspan></text>'
         )
-    rows.append('      <text x="314" y="250" fill="#3fb950">$ hopvorn --version <tspan fill="#a5d6ff">[v1.0.0]</tspan></text>')
+    rows.append('      <text x="314" y="250" fill="#3fb950">$ stintlock --version <tspan fill="#a5d6ff">[v0.1.0]</tspan></text>')
     rows.append(f'      <text x="314" y="264" fill="#e6edf3">listening: {repo_count} repos · Tamil Nadu</text>')
     rows.append('      <text x="314" y="278" fill="#3fb950">$ _</text>')
     rows.append("    </g>")
@@ -179,6 +313,7 @@ def main() -> int:
         method="POST",
         body={"query": GRAPHQL_QUERY, "variables": {"login": OWNER}},
     )
+    assert isinstance(gql, dict)
     user = gql["data"]["user"]
     public_repos = int(user["repositories"]["totalCount"])
     total_prs = int(user["pullRequests"]["totalCount"])
@@ -195,11 +330,18 @@ def main() -> int:
         f"https://api.github.com/search/commits?{q_commits}",
         accept="application/vnd.github+json",
     )
+    assert isinstance(commit_search, dict)
     total_commits = max(
         int(commit_search.get("total_count", 0)),
         int(contrib_coll.get("totalCommitContributions", 0)),
     )
     recent_commits = commit_search.get("items", [])
+
+    events_raw = gh_request(
+        f"https://api.github.com/users/{OWNER}/events/public?per_page=30",
+        accept="application/vnd.github+json",
+    )
+    events = events_raw if isinstance(events_raw, list) else []
 
     # 1. about-stats-card.svg
     about_path = ASSETS / "about-stats-card.svg"
@@ -242,6 +384,28 @@ def main() -> int:
         )
     ET.fromstring(hero_svg)
     hero_path.write_text(hero_svg, encoding="utf-8")
+
+    # 4. README.md live activity section
+    readme_path = ROOT / "README.md"
+    readme_md = readme_path.read_text(encoding="utf-8")
+    if "<!-- LIVE_ACTIVITY_START -->" in readme_md:
+        readme_md = replace_markdown_block(
+            readme_md,
+            "<!-- LIVE_ACTIVITY_START -->",
+            "<!-- LIVE_ACTIVITY_END -->",
+            build_live_activity_markdown(
+                events,
+                recent_commits,
+                {
+                    "commits": total_commits,
+                    "prs": total_prs,
+                    "repos": public_repos,
+                    "contributions": total_contributions,
+                    "cur_streak": cur_streak,
+                },
+            ),
+        )
+        readme_path.write_text(readme_md, encoding="utf-8")
 
     print(
         f"Updated stats: commits={total_commits}, prs={total_prs}, "

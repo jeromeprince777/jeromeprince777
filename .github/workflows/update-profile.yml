@@ -32,13 +32,13 @@ jobs:
           GITHUB_ACTOR: ${{ github.repository_owner }}
         run: python .github/scripts/update_stats.py
 
-      - name: Commit updated SVGs if changed
+      - name: Commit updated profile stats and README if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain assets/)" ]; then
-            git add assets/
-            git commit -m "chore(profile): refresh live GitHub stats [skip ci]"
+          if [ -n "$(git status --porcelain assets/ README.md)" ]; then
+            git add assets/ README.md
+            git commit -m "chore(profile): refresh live GitHub stats & activity [skip ci]"
             git push
           else
             echo "No changes to profile metrics."
