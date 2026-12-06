@@ -21,6 +21,7 @@
 
 | Project | Focus | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **Retrivellum** | Framework-independent RAG regression testing & evidence-loss debugging toolkit ([`retrivellum`](https://pypi.org/project/retrivellum/) on PyPI) | `Python` · `RAG` · `CLI` | [View Repo →](https://github.com/jeromeprince777/retrivellum) |
 | **StintLock** | Local-first, Git-aware checkpoint & handoff toolkit for AI coding agents ([`stintlock`](https://pypi.org/project/stintlock/) on PyPI) | `Python` · `Git` · `MCP` | [View Repo →](https://github.com/jeromeprince777/StintLock) |
 | **Hopvorn** | A lightweight Windows VPN application with free server access, one-click connectivity, and a clean, simple interface. No subscriptions required. ([Website](https://jeromeprince777.github.io/Hopvorn/)) | `Rust` · `Tauri` · `OpenVPN` | [View Repo →](https://github.com/jeromeprince777/Hopvorn) |
 | **llmroute** | Evidence-based LLM routing engine powered by LiteLLM ([`llmroute-ai`](https://pypi.org/project/llmroute-ai/) on PyPI) | `Python` · `LiteLLM` · `FastAPI` | [View Repo →](https://github.com/jeromeprince777/llmroute) |
@@ -36,18 +37,18 @@
 ### Live Activity
 
 <!-- LIVE_ACTIVITY_START -->
-**181** commits · **73** PRs · **11** public repos · **314** contributions this year · **4d** active streak
+**232** commits · **84** PRs · **11** public repos · **360** contributions this year · **5d** active streak
 
 | Date (UTC) | Event | Details | Repository |
 | :--- | :--- | :--- | :--- |
-| `2026-12-05 15:24` | `PR Opened` | [Pull Request #36](https://github.com/jeromeprince777/retrivellum/pull/36) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
-| `2026-12-05 15:23` | `PR Opened` | [Pull Request #35](https://github.com/jeromeprince777/retrivellum/pull/35) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
-| `2026-12-05 15:22` | `PR Merged` | [Pull Request #32](https://github.com/jeromeprince777/retrivellum/pull/32) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
-| `2026-12-05 15:21` | `PR Merged` | [Pull Request #31](https://github.com/jeromeprince777/retrivellum/pull/31) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
-| `2026-12-05 15:21` | `PR Opened` | [Pull Request #34](https://github.com/jeromeprince777/retrivellum/pull/34) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
-| `2026-12-05 15:20` | `PR Opened` | [Pull Request #33](https://github.com/jeromeprince777/retrivellum/pull/33) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
-| `2026-12-05 15:19` | `PR Opened` | [Pull Request #32](https://github.com/jeromeprince777/retrivellum/pull/32) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
-| `2026-12-05 15:19` | `Commit` | [`14c2bf6`](https://github.com/jeromeprince777/retrivellum/commit/14c2bf6306ba1774c2c036a4caef6d591d2f4807) feat(cli): implement full Typer CLI commands and offlin… | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:42` | `PR Merged` | [Pull Request #52](https://github.com/jeromeprince777/retrivellum/pull/52) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:42` | `PR Opened` | [Pull Request #52](https://github.com/jeromeprince777/retrivellum/pull/52) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:41` | `Commit` | [`02fdd31`](https://github.com/jeromeprince777/retrivellum/commit/02fdd31d238967ac8f2d6cafd3b61a1643f50e6a) ci(docs): add documentation, SVG, YAML, and license val… | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:41` | `PR Merged` | [Pull Request #51](https://github.com/jeromeprince777/retrivellum/pull/51) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:41` | `PR Merged` | [Pull Request #50](https://github.com/jeromeprince777/retrivellum/pull/50) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:40` | `PR Merged` | [Pull Request #49](https://github.com/jeromeprince777/retrivellum/pull/49) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:40` | `PR Merged` | [Pull Request #48](https://github.com/jeromeprince777/retrivellum/pull/48) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-06 06:39` | `PR Opened` | [Pull Request #51](https://github.com/jeromeprince777/retrivellum/pull/51) | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
 <!-- LIVE_ACTIVITY_END -->
 
 <div align="center">

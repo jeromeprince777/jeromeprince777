@@ -300,7 +300,7 @@ def build_terminal_lines(commits: list[dict], repo_count: int) -> str:
         rows.append(
             f'      <text x="314" y="{y}" fill="#79c0ff">{html.escape(sha)} <tspan fill="#e6edf3">{html.escape(label)}</tspan></text>'
         )
-    rows.append('      <text x="314" y="250" fill="#3fb950">$ stintlock --version <tspan fill="#a5d6ff">[v0.1.0]</tspan></text>')
+    rows.append('      <text x="314" y="250" fill="#3fb950">$ retrivellum --version <tspan fill="#a5d6ff">[v0.1.0]</tspan></text>')
     rows.append(f'      <text x="314" y="264" fill="#e6edf3">listening: {repo_count} repos · Tamil Nadu</text>')
     rows.append('      <text x="314" y="278" fill="#3fb950">$ _</text>')
     rows.append("    </g>")
