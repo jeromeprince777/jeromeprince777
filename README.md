@@ -37,15 +37,18 @@
 ### Live Activity
 
 <!-- LIVE_ACTIVITY_START -->
-**213** commits · **87** PRs · **12** public repos · **386** contributions this year · **7d** active streak
+**264** commits · **108** PRs · **12** public repos · **458** contributions this year · **8d** active streak
 
 | Date (UTC) | Event | Details | Repository |
 | :--- | :--- | :--- | :--- |
-| `2026-12-08 04:52` | `PR Opened` | [Pull Request #22](https://github.com/jeromeprince777/depveridian/pull/22) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
-| `2026-12-08 04:28` | `PR Opened` | [Pull Request #21](https://github.com/jeromeprince777/depveridian/pull/21) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
-| `2026-12-08 04:23` | `Commit` | [`c7a3e87`](https://github.com/jeromeprince777/depveridian/commit/c7a3e870e1764fc600a6b927115d0d59b2feb9cf) chore: initialize repository with MIT license and gitig… | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
-| `2026-12-06 06:58` | `Commit` | [`6ed5996`](https://github.com/jeromeprince777/jeromeprince777/commit/6ed5996a12fd95431bf21b9b9def1f89897564c7) feat(profile): highlight Retrivellum and refresh live G… | [`jeromeprince777`](https://github.com/jeromeprince777/jeromeprince777) |
-| `2026-12-06 06:41` | `Commit` | [`02fdd31`](https://github.com/jeromeprince777/retrivellum/commit/02fdd31d238967ac8f2d6cafd3b61a1643f50e6a) ci(docs): add documentation, SVG, YAML, and license val… | [`retrivellum`](https://github.com/jeromeprince777/retrivellum) |
+| `2026-12-09 12:53` | `PR Merged` | [Pull Request #43](https://github.com/jeromeprince777/depveridian/pull/43) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
+| `2026-12-09 12:52` | `PR Opened` | [Pull Request #43](https://github.com/jeromeprince777/depveridian/pull/43) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
+| `2026-12-09 12:51` | `Commit` | [`099fd0a`](https://github.com/jeromeprince777/depveridian/commit/099fd0a6a69f68660ddd48c6e88ced4cc0810f6a) chore(release): prepare v0.1.0 packaging, Dockerfile, n… | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
+| `2026-12-09 12:49` | `PR Merged` | [Pull Request #42](https://github.com/jeromeprince777/depveridian/pull/42) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
+| `2026-12-09 12:48` | `PR Opened` | [Pull Request #42](https://github.com/jeromeprince777/depveridian/pull/42) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
+| `2026-12-09 12:48` | `Commit` | [`df92ca8`](https://github.com/jeromeprince777/depveridian/commit/df92ca87d76dd92dc0aac9b4d8876401c3d5cb27) docs(branding): add SVG branding assets, demo captures,… | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
+| `2026-12-09 12:42` | `PR Merged` | [Pull Request #41](https://github.com/jeromeprince777/depveridian/pull/41) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
+| `2026-12-09 12:41` | `Commit` | [`09081c7`](https://github.com/jeromeprince777/depveridian/commit/09081c7dd8512d2ee6084255e95e10c523335ef7) fix(diff): scope lockfile drift detection per manifest… | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
 <!-- LIVE_ACTIVITY_END -->
 
 <div align="center">
