@@ -37,17 +37,12 @@
 ### Live Activity
 
 <!-- LIVE_ACTIVITY_START -->
-**264** commits · **108** PRs · **12** public repos · **458** contributions this year · **8d** active streak
+**264** commits · **108** PRs · **12** public repos · **458** contributions this year · **0d** active streak
 
 | Date (UTC) | Event | Details | Repository |
 | :--- | :--- | :--- | :--- |
-| `2026-12-09 12:53` | `PR Merged` | [Pull Request #43](https://github.com/jeromeprince777/depveridian/pull/43) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
-| `2026-12-09 12:52` | `PR Opened` | [Pull Request #43](https://github.com/jeromeprince777/depveridian/pull/43) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
 | `2026-12-09 12:51` | `Commit` | [`099fd0a`](https://github.com/jeromeprince777/depveridian/commit/099fd0a6a69f68660ddd48c6e88ced4cc0810f6a) chore(release): prepare v0.1.0 packaging, Dockerfile, n… | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
-| `2026-12-09 12:49` | `PR Merged` | [Pull Request #42](https://github.com/jeromeprince777/depveridian/pull/42) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
-| `2026-12-09 12:48` | `PR Opened` | [Pull Request #42](https://github.com/jeromeprince777/depveridian/pull/42) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
 | `2026-12-09 12:48` | `Commit` | [`df92ca8`](https://github.com/jeromeprince777/depveridian/commit/df92ca87d76dd92dc0aac9b4d8876401c3d5cb27) docs(branding): add SVG branding assets, demo captures,… | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
-| `2026-12-09 12:42` | `PR Merged` | [Pull Request #41](https://github.com/jeromeprince777/depveridian/pull/41) | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
 | `2026-12-09 12:41` | `Commit` | [`09081c7`](https://github.com/jeromeprince777/depveridian/commit/09081c7dd8512d2ee6084255e95e10c523335ef7) fix(diff): scope lockfile drift detection per manifest… | [`depveridian`](https://github.com/jeromeprince777/depveridian) |
 <!-- LIVE_ACTIVITY_END -->
 
