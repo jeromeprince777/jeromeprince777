@@ -44,11 +44,11 @@
 | `2026-12-19 15:34` | `PR Merged` | [Pull Request #16](https://github.com/jeromeprince777/agent-retry-lab/pull/16) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
 | `2026-12-19 15:34` | `Commit` | [`73d2a51`](https://github.com/jeromeprince777/agent-retry-lab/commit/73d2a51a8e190c30dad5c5283e70c64b4934b7b6) chore(release): prepare v0.1.0 (#16) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
 | `2026-12-19 15:33` | `PR Opened` | [Pull Request #16](https://github.com/jeromeprince777/agent-retry-lab/pull/16) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 13:51` | `PR Merged` | [Pull Request #14](https://github.com/jeromeprince777/agent-retry-lab/pull/14) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
 | `2026-12-19 13:51` | `Commit` | [`690d33d`](https://github.com/jeromeprince777/agent-retry-lab/commit/690d33daa1650f29bb6a17a83a3f20b405cbbde5) ci: upgrade GitHub Actions to Node 24-compatible versio… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 13:49` | `PR Opened` | [Pull Request #14](https://github.com/jeromeprince777/agent-retry-lab/pull/14) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
 | `2026-12-19 13:30` | `Commit` | [`435822e`](https://github.com/jeromeprince777/agent-retry-lab/commit/435822e5ce60d8886bb4c0792d2ee26acc115347) fix(ci): scope postgres job to persistence and concurre… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
 | `2026-12-19 12:46` | `Commit` | [`82058c7`](https://github.com/jeromeprince777/agent-retry-lab/commit/82058c7e2d1779be4150785bcada963003feef3c) chore: ignore TypeScript buildinfo cache | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-19 12:46` | `Commit` | [`01f1ad3`](https://github.com/jeromeprince777/agent-retry-lab/commit/01f1ad37ba5fb97bf4b555df02259aee8aeb4715) docs: add MkDocs site, ADRs, skills, SVG assets, README… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-19 12:46` | `Commit` | [`19e770b`](https://github.com/jeromeprince777/agent-retry-lab/commit/19e770b219175c433311b4f50a374c887a1fda1c) feat: add React and TypeScript dashboard backed by live… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
 <!-- LIVE_ACTIVITY_END -->
 
 <div align="center">
