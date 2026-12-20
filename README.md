@@ -37,18 +37,18 @@
 ### Live Activity
 
 <!-- LIVE_ACTIVITY_START -->
-**284** commits · **113** PRs · **13** public repos · **487** contributions this year · **1d** active streak
+**288** commits · **117** PRs · **13** public repos · **499** contributions this year · **2d** active streak
 
 | Date (UTC) | Event | Details | Repository |
 | :--- | :--- | :--- | :--- |
-| `2026-12-19 15:34` | `PR Merged` | [Pull Request #16](https://github.com/jeromeprince777/agent-retry-lab/pull/16) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 15:34` | `Commit` | [`73d2a51`](https://github.com/jeromeprince777/agent-retry-lab/commit/73d2a51a8e190c30dad5c5283e70c64b4934b7b6) chore(release): prepare v0.1.0 (#16) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 15:33` | `PR Opened` | [Pull Request #16](https://github.com/jeromeprince777/agent-retry-lab/pull/16) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 13:51` | `Commit` | [`690d33d`](https://github.com/jeromeprince777/agent-retry-lab/commit/690d33daa1650f29bb6a17a83a3f20b405cbbde5) ci: upgrade GitHub Actions to Node 24-compatible versio… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 13:30` | `Commit` | [`435822e`](https://github.com/jeromeprince777/agent-retry-lab/commit/435822e5ce60d8886bb4c0792d2ee26acc115347) fix(ci): scope postgres job to persistence and concurre… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 12:46` | `Commit` | [`82058c7`](https://github.com/jeromeprince777/agent-retry-lab/commit/82058c7e2d1779be4150785bcada963003feef3c) chore: ignore TypeScript buildinfo cache | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 12:46` | `Commit` | [`01f1ad3`](https://github.com/jeromeprince777/agent-retry-lab/commit/01f1ad37ba5fb97bf4b555df02259aee8aeb4715) docs: add MkDocs site, ADRs, skills, SVG assets, README… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-19 12:46` | `Commit` | [`19e770b`](https://github.com/jeromeprince777/agent-retry-lab/commit/19e770b219175c433311b4f50a374c887a1fda1c) feat: add React and TypeScript dashboard backed by live… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:53` | `PR Merged` | [Pull Request #24](https://github.com/jeromeprince777/agent-retry-lab/pull/24) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:53` | `Commit` | [`5a0b9f3`](https://github.com/jeromeprince777/agent-retry-lab/commit/5a0b9f3434bc4c74f24226eb102f4994767c2739) test: expand CLI, fault proxy, and ledger edge-case cov… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:51` | `PR Opened` | [Pull Request #24](https://github.com/jeromeprince777/agent-retry-lab/pull/24) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:50` | `PR Merged` | [Pull Request #22](https://github.com/jeromeprince777/agent-retry-lab/pull/22) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:50` | `Commit` | [`b15bfd5`](https://github.com/jeromeprince777/agent-retry-lab/commit/b15bfd5332215209305fe1ad7eda7b731d6f40bc) fix(benchmarks): flag corrupted receipts claimed as suc… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:49` | `PR Opened` | [Pull Request #22](https://github.com/jeromeprince777/agent-retry-lab/pull/22) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:47` | `PR Merged` | [Pull Request #20](https://github.com/jeromeprince777/agent-retry-lab/pull/20) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-20 17:47` | `Commit` | [`7d0f790`](https://github.com/jeromeprince777/agent-retry-lab/commit/7d0f7909232b0870243fc8ab107154952ff60237) fix(api): lazily initialize ledger DB and return 503 wh… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
 <!-- LIVE_ACTIVITY_END -->
 
 <div align="center">

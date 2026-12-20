@@ -269,12 +269,12 @@
     <!-- LIVE_TERMINAL_START -->
     <g class="terminal-lines mono" font-size="10.5">
       <text x="314" y="152" fill="#3fb950">$ git log --oneline -n 6</text>
-      <text x="314" y="166" fill="#79c0ff">73d2a51 <tspan fill="#e6edf3">agent-retry-lab: chore(release)...</tspan></text>
-      <text x="314" y="180" fill="#79c0ff">690d33d <tspan fill="#e6edf3">agent-retry-lab: ci: upgrade Gi...</tspan></text>
-      <text x="314" y="194" fill="#79c0ff">435822e <tspan fill="#e6edf3">agent-retry-lab: fix(ci): scope...</tspan></text>
-      <text x="314" y="208" fill="#79c0ff">82058c7 <tspan fill="#e6edf3">agent-retry-lab: chore: ignore ...</tspan></text>
-      <text x="314" y="222" fill="#79c0ff">01f1ad3 <tspan fill="#e6edf3">agent-retry-lab: docs: add MkDo...</tspan></text>
-      <text x="314" y="236" fill="#79c0ff">19e770b <tspan fill="#e6edf3">agent-retry-lab: feat: add Reac...</tspan></text>
+      <text x="314" y="166" fill="#79c0ff">5a0b9f3 <tspan fill="#e6edf3">agent-retry-lab: test: expand C...</tspan></text>
+      <text x="314" y="180" fill="#79c0ff">b15bfd5 <tspan fill="#e6edf3">agent-retry-lab: fix(benchmarks...</tspan></text>
+      <text x="314" y="194" fill="#79c0ff">7d0f790 <tspan fill="#e6edf3">agent-retry-lab: fix(api): lazi...</tspan></text>
+      <text x="314" y="208" fill="#79c0ff">367b0c1 <tspan fill="#e6edf3">agent-retry-lab: fix: enforce H...</tspan></text>
+      <text x="314" y="222" fill="#79c0ff">73d2a51 <tspan fill="#e6edf3">agent-retry-lab: chore(release)...</tspan></text>
+      <text x="314" y="236" fill="#79c0ff">690d33d <tspan fill="#e6edf3">agent-retry-lab: ci: upgrade Gi...</tspan></text>
       <text x="314" y="250" fill="#3fb950">$ retrivellum --version <tspan fill="#a5d6ff">[v0.1.0]</tspan></text>
       <text x="314" y="264" fill="#e6edf3">listening: 13 repos · Tamil Nadu</text>
       <text x="314" y="278" fill="#3fb950">$ _</text>
