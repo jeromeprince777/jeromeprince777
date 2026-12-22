@@ -37,18 +37,18 @@
 ### Live Activity
 
 <!-- LIVE_ACTIVITY_START -->
-**289** commits · **118** PRs · **13** public repos · **502** contributions this year · **3d** active streak
+**337** commits · **128** PRs · **14** public repos · **571** contributions this year · **4d** active streak
 
 | Date (UTC) | Event | Details | Repository |
 | :--- | :--- | :--- | :--- |
-| `2026-12-21 16:25` | `PR Merged` | [Pull Request #26](https://github.com/jeromeprince777/agent-retry-lab/pull/26) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-21 16:25` | `Commit` | [`cf50f41`](https://github.com/jeromeprince777/agent-retry-lab/commit/cf50f41b6a0748a2be5d84cde002a4349646901d) fix(api,dashboard): record and render audit events in e… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-21 16:24` | `PR Opened` | [Pull Request #26](https://github.com/jeromeprince777/agent-retry-lab/pull/26) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-20 17:53` | `PR Merged` | [Pull Request #24](https://github.com/jeromeprince777/agent-retry-lab/pull/24) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-20 17:53` | `Commit` | [`5a0b9f3`](https://github.com/jeromeprince777/agent-retry-lab/commit/5a0b9f3434bc4c74f24226eb102f4994767c2739) test: expand CLI, fault proxy, and ledger edge-case cov… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-20 17:51` | `PR Opened` | [Pull Request #24](https://github.com/jeromeprince777/agent-retry-lab/pull/24) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-20 17:50` | `PR Merged` | [Pull Request #22](https://github.com/jeromeprince777/agent-retry-lab/pull/22) | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
-| `2026-12-20 17:50` | `Commit` | [`b15bfd5`](https://github.com/jeromeprince777/agent-retry-lab/commit/b15bfd5332215209305fe1ad7eda7b731d6f40bc) fix(benchmarks): flag corrupted receipts claimed as suc… | [`agent-retry-lab`](https://github.com/jeromeprince777/agent-retry-lab) |
+| `2026-12-22 09:08` | `PR Merged` | [Pull Request #20](https://github.com/jeromeprince777/credex/pull/20) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-22 09:06` | `PR Opened` | [Pull Request #20](https://github.com/jeromeprince777/credex/pull/20) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-22 09:06` | `Commit` | [`f159f13`](https://github.com/jeromeprince777/credex/commit/f159f13cc368f1c876e22ab72b67da49c54e9501) docs: record stylesheet verification and intake regress… | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-22 09:05` | `Commit` | [`6a86c25`](https://github.com/jeromeprince777/credex/commit/6a86c259184dfeaa0587a4f1803c257f314f62fb) fix: preserve accessible intake labels when styles are… | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-22 09:02` | `PR Merged` | [Pull Request #18](https://github.com/jeromeprince777/credex/pull/18) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-22 09:01` | `PR Opened` | [Pull Request #18](https://github.com/jeromeprince777/credex/pull/18) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-22 09:01` | `Commit` | [`656eceb`](https://github.com/jeromeprince777/credex/commit/656ecebd81259a0c9dfa325b7654f73714ce9103) docs: record recovery checks and pricing equivalence me… | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-22 09:00` | `Commit` | [`2cd4d65`](https://github.com/jeromeprince777/credex/commit/2cd4d6530b3fef37657bdf607dda1afd8e49e16a) fix: recover saved edits after an interrupted editor lo… | [`credex`](https://github.com/jeromeprince777/credex) |
 <!-- LIVE_ACTIVITY_END -->
 
 <div align="center">
