@@ -37,7 +37,7 @@
 ### Live Activity
 
 <!-- LIVE_ACTIVITY_START -->
-**337** commits · **128** PRs · **14** public repos · **571** contributions this year · **4d** active streak
+**337** commits · **128** PRs · **14** public repos · **571** contributions this year · **0d** active streak
 
 | Date (UTC) | Event | Details | Repository |
 | :--- | :--- | :--- | :--- |
