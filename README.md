@@ -37,18 +37,18 @@
 ### Live Activity
 
 <!-- LIVE_ACTIVITY_START -->
-**337** commits · **128** PRs · **14** public repos · **571** contributions this year · **0d** active streak
+**350** commits · **131** PRs · **14** public repos · **590** contributions this year · **1d** active streak
 
 | Date (UTC) | Event | Details | Repository |
 | :--- | :--- | :--- | :--- |
-| `2026-12-22 09:08` | `PR Merged` | [Pull Request #20](https://github.com/jeromeprince777/credex/pull/20) | [`credex`](https://github.com/jeromeprince777/credex) |
-| `2026-12-22 09:06` | `PR Opened` | [Pull Request #20](https://github.com/jeromeprince777/credex/pull/20) | [`credex`](https://github.com/jeromeprince777/credex) |
-| `2026-12-22 09:06` | `Commit` | [`f159f13`](https://github.com/jeromeprince777/credex/commit/f159f13cc368f1c876e22ab72b67da49c54e9501) docs: record stylesheet verification and intake regress… | [`credex`](https://github.com/jeromeprince777/credex) |
-| `2026-12-22 09:05` | `Commit` | [`6a86c25`](https://github.com/jeromeprince777/credex/commit/6a86c259184dfeaa0587a4f1803c257f314f62fb) fix: preserve accessible intake labels when styles are… | [`credex`](https://github.com/jeromeprince777/credex) |
-| `2026-12-22 09:02` | `PR Merged` | [Pull Request #18](https://github.com/jeromeprince777/credex/pull/18) | [`credex`](https://github.com/jeromeprince777/credex) |
-| `2026-12-22 09:01` | `PR Opened` | [Pull Request #18](https://github.com/jeromeprince777/credex/pull/18) | [`credex`](https://github.com/jeromeprince777/credex) |
-| `2026-12-22 09:01` | `Commit` | [`656eceb`](https://github.com/jeromeprince777/credex/commit/656ecebd81259a0c9dfa325b7654f73714ce9103) docs: record recovery checks and pricing equivalence me… | [`credex`](https://github.com/jeromeprince777/credex) |
-| `2026-12-22 09:00` | `Commit` | [`2cd4d65`](https://github.com/jeromeprince777/credex/commit/2cd4d6530b3fef37657bdf607dda1afd8e49e16a) fix: recover saved edits after an interrupted editor lo… | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:29` | `PR Merged` | [Pull Request #26](https://github.com/jeromeprince777/credex/pull/26) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:27` | `PR Opened` | [Pull Request #26](https://github.com/jeromeprince777/credex/pull/26) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:25` | `Commit` | [`8144ada`](https://github.com/jeromeprince777/credex/commit/8144adafb833e372f4e72491b2b02b89c85df8ed) docs: reconcile the daily log and publish measured rele… | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:25` | `Commit` | [`2ef64f1`](https://github.com/jeromeprince777/credex/commit/2ef64f1fae28f878f3b2cc6151339368cab71fcf) docs: clarify market assumptions, owner feedback and co… | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:24` | `Commit` | [`cf0c82f`](https://github.com/jeromeprince777/credex/commit/cf0c82fd1902e7b589e8fe271ea59ccedc685b54) docs: explain receipt calculations, model eligibility a… | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:14` | `PR Merged` | [Pull Request #24](https://github.com/jeromeprince777/credex/pull/24) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:13` | `PR Opened` | [Pull Request #24](https://github.com/jeromeprince777/credex/pull/24) | [`credex`](https://github.com/jeromeprince777/credex) |
+| `2026-12-26 08:13` | `Commit` | [`1d742c7`](https://github.com/jeromeprince777/credex/commit/1d742c75635e341cde937b702703370cea79591a) docs: record live walkthroughs and keep payer eligibili… | [`credex`](https://github.com/jeromeprince777/credex) |
 <!-- LIVE_ACTIVITY_END -->
 
 <div align="center">
